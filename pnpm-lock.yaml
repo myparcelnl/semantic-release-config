@@ -168,10 +168,10 @@ importers:
     dependencies:
       '@anolilab/semantic-release-pnpm':
         specifier: ^8.1.36
-        version: 8.1.36(json5@2.2.3)(supports-color@7.2.0)
+        version: 8.1.37(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@7.2.0)
       '@iwavesmedia/semantic-release-composer':
         specifier: ^1.0.0
-        version: 1.0.0
+        version: 1.1.1
       '@semantic-release/changelog':
         specifier: ^6.0.1
         version: 6.0.3(semantic-release@25.0.9(supports-color@7.2.0))
@@ -189,7 +189,7 @@ importers:
         version: 12.0.9(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/release-notes-generator':
         specifier: ^15.0.0-beta.3
-        version: 15.0.0-beta.3(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 15.0.1(@semantic-release/core@1.0.0(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0))(supports-color@7.2.0)
       conventional-changelog-conventionalcommits:
         specifier: ^10.4.1
         version: 10.4.1
@@ -199,16 +199,16 @@ importers:
     devDependencies:
       '@myparcel-dev/eslint-config-esnext':
         specifier: ^1.4.0
-        version: 1.4.0(eslint@8.38.0(supports-color@7.2.0))
+        version: 1.4.1(eslint@8.38.0(supports-color@7.2.0))
       '@myparcel-dev/eslint-config-node':
         specifier: ^1.4.0
-        version: 1.4.0(eslint@8.38.0(supports-color@7.2.0))
+        version: 1.4.1(eslint@8.38.0(supports-color@7.2.0))
       '@myparcel-dev/eslint-config-prettier':
         specifier: ^1.4.0
-        version: 1.4.0(eslint@8.38.0(supports-color@7.2.0))(prettier@2.8.7)
+        version: 1.4.1(eslint@8.38.0(supports-color@7.2.0))(prettier@2.8.7)
       '@myparcel-dev/prettier-config':
         specifier: ^2.0.1
-        version: 2.0.1
+        version: 2.0.8
       eslint:
         specifier: ^8.38.0
         version: 8.38.0(supports-color@7.2.0)
@@ -237,8 +237,8 @@ packages:
     resolution: {integrity: sha512-e3KBrm9Fr2xCmSyKc17cWyL6jOwHJWciiSb6FbRveAmykn0vwYQT1Bf4BJNkuEhCUXNsJL1aN70czA5atzlGzw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
-  '@anolilab/semantic-release-pnpm@8.1.36':
-    resolution: {integrity: sha512-oPvhZuZ0YlKUSLBpcGvqtmVp61cAXXo0pYUNT3gKF6QE3oCSMy2kLvHDoSGxm6qEcpK2F8VRF5FLXAjcBu10cw==}
+  '@anolilab/semantic-release-pnpm@8.1.37':
+    resolution: {integrity: sha512-Sph1jRQnw3+//dfq5qqAK9Fmim1jvN7KP+EHYtQStMBui2myQha++LbuynT89Ev7WHhGp5Ec6ydni3BpksfVDQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
   '@antfu/install-pkg@2.1.0':
@@ -291,41 +291,38 @@ packages:
     resolution: {integrity: sha512-ZnQMnLV4e7hDlUvw8H+U8ASL02SS2Gn6+9Ac3wGGLIe7+je2AeAOxPY+izIPJDfFDb7eDjev0Us8MO1iFRN8hA==}
     deprecated: Use @eslint/object-schema instead
 
-  '@iwavesmedia/semantic-release-composer@1.0.0':
-    resolution: {integrity: sha512-DXT1ghphZrfsRvdnNkwRadEbXHxkBwEWhJLlIhEnAlJl61kg1PJB7p0hok48wNVe86glUbElABziWC8YUcvzyw==}
+  '@iwavesmedia/semantic-release-composer@1.1.1':
+    resolution: {integrity: sha512-gSyoUGQv3iB327krxjiMWBmiN5WZ2poj5d/EmdwfzHJipzPJgy/sPYW26IMhXyF4gtFi8TPvnJVH3TjFeMTR0A==}
 
-  '@myparcel-dev/eslint-config-es6@1.4.0':
-    resolution: {integrity: sha512-qVM8QG8lYpmLFpi7lMjcL2Peki1FvxD83EOWv/7lDVyINqXnO8+g75mdMkVrHMmQBRh2j1xGPPHL+8GwUGm4zg==}
+  '@myparcel-dev/eslint-config-es6@1.4.1':
+    resolution: {integrity: sha512-j18e3X9kYBFRZwHTa7z5pbLD7QdTOrSYb0+TJNlz1gXxSS3IedMzKywQmHW8SeNPX/cAX/91sZ13yZecWh8ltA==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-esnext@1.4.0':
-    resolution: {integrity: sha512-1hlq8ENBVKIbvlRgVusYYPC0teoJ5JE/y88Xj3LqJx4CIE7M5RBZGyeZ1vcQzSIX71KJMIQ05M8H+D2d4f1/kQ==}
+  '@myparcel-dev/eslint-config-esnext@1.4.1':
+    resolution: {integrity: sha512-pBRDEY3YMNVtrI/mMveb947wXwzvK01qIXMAyYKc1wBqnv4L1uic5eyayb6b1G1x2HFCtd+2ZVlMb0Rl9JsawQ==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-node@1.4.0':
-    resolution: {integrity: sha512-UADV4QUlkCbV9/97v2wRL7gPc9MtUlm+YD1zl4vmL0MNXuUnamamiCUx1CeSqqbJGTs5zDWsauhnaAHbealWYg==}
+  '@myparcel-dev/eslint-config-node@1.4.1':
+    resolution: {integrity: sha512-7ZXjoaVPz6tefQXAZ4E1L/4rc8d2Z9JF12QUi2vG3kq9bfFVqxOAa1XUBYu0+EAe4qh2qVmVWxOslFK9cSadig==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-prettier@1.4.0':
-    resolution: {integrity: sha512-GU4SYGsBIE3US0sfA1N8ZIlgAZE9QaLU7HuaL2D2rCvaN15Aqu6IKzPsmywq2xU92qcjAs5dI/41/WhYGO5KKA==}
+  '@myparcel-dev/eslint-config-prettier@1.4.1':
+    resolution: {integrity: sha512-HniDl+0ggRoBa95f0ERg/c4PO9fRngmwzQjKNUzOaj+VghTAJuGhUmEXt4RUqfEHfYRMVW2AhqMo4OtyqToKfg==}
     peerDependencies:
       eslint: 7 - 8
       prettier: '>= 2'
 
-  '@myparcel-dev/eslint-config@1.4.0':
-    resolution: {integrity: sha512-XfhmyB/scRLnXqpjDFRINPubldccChackaz+nFIpj+Uco8MQkBDjmUV6AP4wwBHKzGT0O4XM0FELk8ubrEvSow==}
+  '@myparcel-dev/eslint-config@1.4.1':
+    resolution: {integrity: sha512-kNi8zFxMGP9rj7kANcXrS2qprXdSZgdpdDLuf/g6ofN9wBRUEQn7d2zS4WXx5ehiLja0mKuFyAn4bgatjpNDaw==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/prettier-config@2.0.1':
-    resolution: {integrity: sha512-DdjtbGOdWnDDomnc+4mnhHi7ZPVZ+vJw6o5JibMn79MpNtER9gDVeiXOnO/sV7EzmIW6u5CDTdrrj62K5vBFug==}
-
-  '@myparcel/prettier-config@1.1.0':
-    resolution: {integrity: sha512-qvVz0iE4mj6rQplYkpOCmcaYftDzKC3I7w/lbqnHJfMXTjetK69aHe+SwELBJq55CBJ+3H1l7uR2TDgn+a7INQ==}
-    deprecated: 'DEPRECATED: Will be moved to @myparcel-dev/prettier-config'
+  '@myparcel-dev/prettier-config@2.0.8':
+    resolution: {integrity: sha512-3DgDb/RhS72siSDWZHubxKFCyCJL+ceOVy+cL4W3UMPawRhMxJ+yyMpUjbRszjq17o+H7JmlY1sZ9n7IxMVj4w==}
+    engines: {node: '>=24.21'}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -432,6 +429,10 @@ packages:
     peerDependencies:
       semantic-release: '>=20.1.0'
 
+  '@semantic-release/core@1.0.0':
+    resolution: {integrity: sha512-tHXmIcTO62N3Xed8dcNCdyIpirDnZAR/Y0sFXFR4+sSdegv7Ma/+tFMip2YwZ0T40Ng1rQ9CR/5GpxbQZ3/cYg==}
+    engines: {node: '>=26.13'}
+
   '@semantic-release/error@2.2.0':
     resolution: {integrity: sha512-9Tj/qn+y2j+sjCI3Jd+qseGtHjOAeg7dU2/lVcqIQ9TV3QDaDXDYXcoOHU+7o2Hwh8L8ymL4gfuO7KxDs3q2zg==}
 
@@ -473,11 +474,11 @@ packages:
     peerDependencies:
       semantic-release: '>=20.1.0'
 
-  '@semantic-release/release-notes-generator@15.0.0-beta.3':
-    resolution: {integrity: sha512-gqNTU88dMlqwbIoZm/OoUACd304QNFjJGXdF+rKTrIcZ2OOSjmsU3d5eVtzGMk8bbuRJaPgHA/qsbB+OyWEWCg==}
-    engines: {node: ^22.22.2 || >=24.15}
+  '@semantic-release/release-notes-generator@15.0.1':
+    resolution: {integrity: sha512-PPYc3qcxRT8gSkZyWn7az68DHXnqd1mDgoeAOM2cMF0IEmNSj9FLDjObOwVcZzdKbllBjo12Fq7MgM79vI1sjw==}
+    engines: {node: '>=26.13'}
     peerDependencies:
-      semantic-release: '>=20.1.0'
+      '@semantic-release/core': '>=1.0.0'
 
   '@simple-libs/stream-utils@1.2.0':
     resolution: {integrity: sha512-KxXvfapcixpz6rVEB6HPjOUZT22yN6v0vI0urQSk1L8MlEWPDFCZkhw2xmkyoTGYeFw7tWTZd7e3lVzRZRN/EA==}
@@ -498,17 +499,19 @@ packages:
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
 
-  '@visulima/fs@5.1.0':
-    resolution: {integrity: sha512-KJmLA9iJAwx+GOhjLT1kcqBhY/s1uOU8eJrBz+TeyZX0h2p5USYKHlNd1p+VaB4/9ltl1MR4oRuXgY5jLP0vOA==}
+  '@visulima/fs@6.1.0':
+    resolution: {integrity: sha512-t+yQaST3uNKYOW3ekZ4wD5jHteDZURiBUu5M3YXoVSNqciTMBpbIsugQlw1TqdIs3cU67uYU65qEQ78IHnGjRA==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     peerDependencies:
+      '@visulima/yaml': 1.0.0
       ini: ^7.0.0
       json5: ^2.2.3
       jsonc-parser: ^3.3.1
-      smol-toml: ^1.7.0
-      yaml: '>=2.9.0'
+      smol-toml: ^1.8.1
     peerDependenciesMeta:
+      '@visulima/yaml':
+        optional: true
       ini:
         optional: true
       json5:
@@ -517,15 +520,13 @@ packages:
         optional: true
       smol-toml:
         optional: true
-      yaml:
-        optional: true
 
-  '@visulima/fs@6.1.0':
-    resolution: {integrity: sha512-t+yQaST3uNKYOW3ekZ4wD5jHteDZURiBUu5M3YXoVSNqciTMBpbIsugQlw1TqdIs3cU67uYU65qEQ78IHnGjRA==}
+  '@visulima/fs@7.0.3':
+    resolution: {integrity: sha512-G6g1xPiLenilFA5npS9HhY58yVI9wFNCiCNlnjmU73+/K9gH5GuDRNNEz4vIa1bqHjl8hm4EX90KBlo2k6eyXw==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     peerDependencies:
-      '@visulima/yaml': 1.0.0
+      '@visulima/yaml': 2.0.0
       ini: ^7.0.0
       json5: ^2.2.3
       jsonc-parser: ^3.3.1
@@ -554,6 +555,11 @@ packages:
 
   '@visulima/path@4.0.0':
     resolution: {integrity: sha512-M9cTzZNtTbOl975YAgUzzzwg9xOMqqC2Y2Jy1uFDQufK0sBNgbFnvR0o14jIfNDxACXyhEN3DSuFa4W7U7Hf2g==}
+    engines: {node: ^22.14.0 || >=24.10.0}
+    os: [darwin, linux, win32]
+
+  '@visulima/path@5.0.1':
+    resolution: {integrity: sha512-SkjjMmf3gwWuFrNZH/WEwxJ/WrlU3R2R9lRuRO4eDqHo6bXqM6OYakK2VNocLM5i3RkSwNMs/VZKg5F5RwnJZg==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
@@ -615,6 +621,9 @@ packages:
 
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
+
+  argparse@3.0.4:
+    resolution: {integrity: sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA==}
 
   argue-cli@3.2.0:
     resolution: {integrity: sha512-VipTB0gXgGIFO2Rg9yEVN5wLt2AurJcZqDbgmYSwPwsykhLrQhs240/bfceev4w68lI8JshoOJIk9uW7tFzROw==}
@@ -758,6 +767,10 @@ packages:
 
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
+
+  cosmiconfig@10.0.1:
+    resolution: {integrity: sha512-/zvGoYn0y27QTBmK+0B+oPdEPC4fKGUmJsMTQbDjqph00TrkqfVFW/M+C6ya54sYCgHC6QCwK/mI6djt8cEGHQ==}
+    engines: {node: ^22.18 || >= 24}
 
   cosmiconfig@9.0.2:
     resolution: {integrity: sha512-gtTZxTDau1wL7Y7zifc2dd8jHSK/k6BTx/2Xp/BpdlAdnlYWFVt7qhJqgwi7637yRwRQ3qL4ZidbB4I8tA5VOg==}
@@ -1204,6 +1217,10 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
+  js-yaml@5.6.0:
+    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
+    hasBin: true
+
   json-parse-better-errors@1.0.2:
     resolution: {integrity: sha512-mrqyZKfX5EhL7hvqcV6WG1yYjnjeuYDzDhhcAAUrq8Po85NBQBJP+ZDUT75qZQ98IkUoBqdkExkukOU7Ts2wrw==}
 
@@ -1284,6 +1301,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -2151,12 +2169,12 @@ snapshots:
       ini: 7.0.0
       ts-deepmerge: 8.0.0
 
-  '@anolilab/semantic-release-pnpm@8.1.36(json5@2.2.3)(supports-color@7.2.0)':
+  '@anolilab/semantic-release-pnpm@8.1.37(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@7.2.0)':
     dependencies:
       '@actions/core': 3.0.1
       '@anolilab/rc': 4.0.9
       '@semantic-release/error': 4.0.0
-      '@visulima/fs': 5.1.0(ini@7.0.0)(json5@2.2.3)
+      '@visulima/fs': 7.0.3(@visulima/yaml@1.0.0)(ini@7.0.0)(json5@2.2.3)
       '@visulima/package': 5.0.43(ini@7.0.0)
       '@visulima/path': 3.1.0
       debug: 4.4.3(supports-color@7.2.0)
@@ -2168,11 +2186,11 @@ snapshots:
       registry-auth-token: 5.1.1
       semver: 7.8.5
     transitivePeerDependencies:
+      - '@visulima/yaml'
       - json5
       - jsonc-parser
       - smol-toml
       - supports-color
-      - yaml
 
   '@antfu/install-pkg@2.1.0':
     dependencies:
@@ -2227,40 +2245,37 @@ snapshots:
 
   '@humanwhocodes/object-schema@1.2.1': {}
 
-  '@iwavesmedia/semantic-release-composer@1.0.0':
+  '@iwavesmedia/semantic-release-composer@1.1.1':
     dependencies:
       '@semantic-release/error': 2.2.0
 
-  '@myparcel-dev/eslint-config-es6@1.4.0(eslint@8.38.0(supports-color@7.2.0))':
+  '@myparcel-dev/eslint-config-es6@1.4.1(eslint@8.38.0(supports-color@7.2.0))':
     dependencies:
-      '@myparcel-dev/eslint-config': 1.4.0(eslint@8.38.0(supports-color@7.2.0))
+      '@myparcel-dev/eslint-config': 1.4.1(eslint@8.38.0(supports-color@7.2.0))
       eslint: 8.38.0(supports-color@7.2.0)
 
-  '@myparcel-dev/eslint-config-esnext@1.4.0(eslint@8.38.0(supports-color@7.2.0))':
+  '@myparcel-dev/eslint-config-esnext@1.4.1(eslint@8.38.0(supports-color@7.2.0))':
     dependencies:
-      '@myparcel-dev/eslint-config-es6': 1.4.0(eslint@8.38.0(supports-color@7.2.0))
+      '@myparcel-dev/eslint-config-es6': 1.4.1(eslint@8.38.0(supports-color@7.2.0))
       eslint: 8.38.0(supports-color@7.2.0)
 
-  '@myparcel-dev/eslint-config-node@1.4.0(eslint@8.38.0(supports-color@7.2.0))':
+  '@myparcel-dev/eslint-config-node@1.4.1(eslint@8.38.0(supports-color@7.2.0))':
     dependencies:
-      '@myparcel-dev/eslint-config': 1.4.0(eslint@8.38.0(supports-color@7.2.0))
+      '@myparcel-dev/eslint-config': 1.4.1(eslint@8.38.0(supports-color@7.2.0))
       eslint: 8.38.0(supports-color@7.2.0)
 
-  '@myparcel-dev/eslint-config-prettier@1.4.0(eslint@8.38.0(supports-color@7.2.0))(prettier@2.8.7)':
+  '@myparcel-dev/eslint-config-prettier@1.4.1(eslint@8.38.0(supports-color@7.2.0))(prettier@2.8.7)':
     dependencies:
-      '@myparcel/prettier-config': 1.1.0
       eslint: 8.38.0(supports-color@7.2.0)
       eslint-config-prettier: 8.10.2(eslint@8.38.0(supports-color@7.2.0))
       eslint-plugin-prettier: 4.2.5(eslint-config-prettier@8.10.2(eslint@8.38.0(supports-color@7.2.0)))(eslint@8.38.0(supports-color@7.2.0))(prettier@2.8.7)
       prettier: 2.8.7
 
-  '@myparcel-dev/eslint-config@1.4.0(eslint@8.38.0(supports-color@7.2.0))':
+  '@myparcel-dev/eslint-config@1.4.1(eslint@8.38.0(supports-color@7.2.0))':
     dependencies:
       eslint: 8.38.0(supports-color@7.2.0)
 
-  '@myparcel-dev/prettier-config@2.0.1': {}
-
-  '@myparcel/prettier-config@1.1.0': {}
+  '@myparcel-dev/prettier-config@2.0.8': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -2396,6 +2411,33 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@semantic-release/core@1.0.0(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)':
+    dependencies:
+      '@semantic-release/commit-analyzer': 14.0.0-beta.4(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)
+      '@semantic-release/error': 4.0.0
+      aggregate-error: 5.0.0
+      cosmiconfig: 10.0.1
+      debug: 4.4.3(supports-color@7.2.0)
+      env-ci: 11.2.0
+      execa: 10.2.1
+      figures: 6.1.0
+      get-stream: 6.0.1
+      git-log-parser: 1.2.0
+      hook-std: 4.0.0
+      hosted-git-info: 10.1.1
+      import-from-esm: 2.0.0(supports-color@7.2.0)
+      lodash-es: 4.18.1
+      micromatch: 4.0.8
+      p-each-series: 3.0.0
+      p-reduce: 3.0.0
+      read-package-up: 12.0.0
+      resolve-from: 5.0.0
+      semver: 7.8.5
+      signale: 1.4.0
+    transitivePeerDependencies:
+      - semantic-release
+      - supports-color
+
   '@semantic-release/error@2.2.0': {}
 
   '@semantic-release/error@3.0.0': {}
@@ -2485,8 +2527,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@semantic-release/release-notes-generator@15.0.0-beta.3(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@semantic-release/release-notes-generator@15.0.1(@semantic-release/core@1.0.0(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
+      '@semantic-release/core': 1.0.0(semantic-release@25.0.9(supports-color@7.2.0))(supports-color@7.2.0)
       conventional-changelog-angular: 9.4.0
       conventional-changelog-conventionalcommits: 10.4.1
       conventional-changelog-writer: 9.3.0
@@ -2495,8 +2538,7 @@ snapshots:
       debug: 4.4.3(supports-color@7.2.0)
       import-from-esm: 2.0.0(supports-color@7.2.0)
       lodash-es: 4.18.1
-      read-package-up: 11.0.0
-      semantic-release: 25.0.9(supports-color@7.2.0)
+      read-package-up: 12.0.0
     transitivePeerDependencies:
       - supports-color
 
@@ -2510,16 +2552,17 @@ snapshots:
 
   '@types/normalize-package-data@2.4.4': {}
 
-  '@visulima/fs@5.1.0(ini@7.0.0)(json5@2.2.3)':
-    dependencies:
-      '@visulima/path': 3.1.0
-    optionalDependencies:
-      ini: 7.0.0
-      json5: 2.2.3
-
   '@visulima/fs@6.1.0(@visulima/yaml@1.0.0)(ini@7.0.0)(json5@2.2.3)':
     dependencies:
       '@visulima/path': 4.0.0
+    optionalDependencies:
+      '@visulima/yaml': 1.0.0
+      ini: 7.0.0
+      json5: 2.2.3
+
+  '@visulima/fs@7.0.3(@visulima/yaml@1.0.0)(ini@7.0.0)(json5@2.2.3)':
+    dependencies:
+      '@visulima/path': 5.0.1
     optionalDependencies:
       '@visulima/yaml': 1.0.0
       ini: 7.0.0
@@ -2541,6 +2584,8 @@ snapshots:
   '@visulima/path@3.1.0': {}
 
   '@visulima/path@4.0.0': {}
+
+  '@visulima/path@5.0.1': {}
 
   '@visulima/yaml@1.0.0': {}
 
@@ -2590,6 +2635,8 @@ snapshots:
   any-promise@1.3.0: {}
 
   argparse@2.0.1: {}
+
+  argparse@3.0.4: {}
 
   argue-cli@3.2.0: {}
 
@@ -2733,6 +2780,11 @@ snapshots:
   convert-hrtime@5.0.0: {}
 
   core-util-is@1.0.3: {}
+
+  cosmiconfig@10.0.1:
+    dependencies:
+      env-paths: 2.2.1
+      js-yaml: 5.6.0
 
   cosmiconfig@9.0.2:
     dependencies:
@@ -3187,6 +3239,10 @@ snapshots:
   js-yaml@4.3.2:
     dependencies:
       argparse: 2.0.1
+
+  js-yaml@5.6.0:
+    dependencies:
+      argparse: 3.0.4
 
   json-parse-better-errors@1.0.2: {}
 
